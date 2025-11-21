@@ -1,0 +1,83 @@
+{
+	"textures": [
+		{
+			"image": "cowgoal.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 667,
+				"h": 1088
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "cow.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1920,
+						"h": 1080
+					},
+					"spriteSourceSize": {
+						"x": 295,
+						"y": 842,
+						"w": 196,
+						"h": 207
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 196,
+						"h": 207
+					}
+				},
+				{
+					"filename": "ufo.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1920,
+						"h": 1080
+					},
+					"spriteSourceSize": {
+						"x": 160,
+						"y": 75,
+						"w": 467,
+						"h": 305
+					},
+					"frame": {
+						"x": 199,
+						"y": 1,
+						"w": 467,
+						"h": 305
+					}
+				},
+				{
+					"filename": "goalfill.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 1920,
+						"h": 1080
+					},
+					"spriteSourceSize": {
+						"x": 98,
+						"y": 284,
+						"w": 590,
+						"h": 779
+					},
+					"frame": {
+						"x": 1,
+						"y": 308,
+						"w": 590,
+						"h": 779
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:aac92962c793bfaa3d804461de13717c:604f0063264506e55050db8490cf1725:44aada9e55b7af30e01652a2a24ececb$"
+	}
+}
